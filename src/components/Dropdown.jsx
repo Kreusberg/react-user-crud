@@ -17,8 +17,6 @@ function Dropdown( {onChange} ) {
     return (
 
         <div>
-            <span>Digite o nome do cliente principal</span>
-
             <select onChange={(e) => onChange(e.target.value)}>
                 <option value="" >Select the main user</option>
 
@@ -29,7 +27,6 @@ function Dropdown( {onChange} ) {
                 ))}
             </select>
         </div>
-
     );
 }
 
